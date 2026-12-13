@@ -391,10 +391,13 @@ fun VoiceButtonWithoutPermission(onClick: () -> Unit) {
     Icon(
       painterResource(MR.images.ic_keyboard_voice_filled),
       stringResource(MR.strings.icon_descr_record_voice_message),
-      tint = MaterialTheme.colors.primary,
+      tint = Color.White,
       modifier = Modifier
-        .size(34.dp)
-        .padding(4.dp)
+        .size(36.dp)
+        .padding(2.dp)
+        .clip(CircleShape)
+        .background(MaterialTheme.colors.primary)
+        .padding(6.dp)
     )
   }
 }
@@ -419,10 +422,13 @@ private fun RecordVoiceButton(interactionSource: MutableInteractionSource) {
     Icon(
       painterResource(MR.images.ic_keyboard_voice_filled),
       stringResource(MR.strings.icon_descr_record_voice_message),
-      tint = MaterialTheme.colors.primary,
+      tint = Color.White,
       modifier = Modifier
-        .size(34.dp)
-        .padding(4.dp)
+        .size(36.dp)
+        .padding(2.dp)
+        .clip(CircleShape)
+        .background(MaterialTheme.colors.primary)
+        .padding(6.dp)
     )
   }
 }

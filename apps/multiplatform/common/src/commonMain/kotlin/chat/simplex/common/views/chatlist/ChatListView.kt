@@ -635,6 +635,29 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
     }
   }
 
+  if (!stopped && !oneHandUI.value) {
+    barButtons.add {
+      val showMenu = remember { mutableStateOf(false) }
+      Box {
+        IconButton(onClick = { showMenu.value = true }) {
+          Icon(painterResource(MR.images.ic_more_vert), stringResource(MR.strings.settings_section_title_settings), tint = MaterialTheme.colors.onBackground)
+        }
+        DefaultDropdownMenu(showMenu) {
+          ItemAction(stringResource(MR.strings.new_chat), painterResource(MR.images.ic_maps_ugc), onClick = {
+            showMenu.value = false
+            showNewChatSheet(oneHandUI)
+          })
+          ItemAction(stringResource(MR.strings.settings_section_title_settings), painterResource(MR.images.ic_settings), onClick = {
+            showMenu.value = false
+            ModalManager.start.showModalCloseable(cardScreen = true) { close ->
+              SettingsView(chatModel, setPerformLA, close)
+            }
+          })
+        }
+      }
+    }
+  }
+
   val clipboard = LocalClipboardManager.current
   val scope = rememberCoroutineScope()
   val canScrollToZero = remember { derivedStateOf { listState.firstVisibleItemIndex != 0 || listState.firstVisibleItemScrollOffset != 0 } }
