@@ -286,7 +286,7 @@ class AppPreferences {
   val iosCallKitEnabled = mkBoolPreference(SHARED_PREFS_IOS_CALL_KIT_ENABLED, true)
   val iosCallKitCallsInRecents = mkBoolPreference(SHARED_PREFS_IOS_CALL_KIT_CALLS_IN_RECENTS, false)
 
-  val oneHandUI = mkBoolPreference(SHARED_PREFS_ONE_HAND_UI, true)
+  val oneHandUI = mkBoolPreference(SHARED_PREFS_ONE_HAND_UI, false)
   val chatBottomBar = mkBoolPreference(SHARED_PREFS_CHAT_BOTTOM_BAR, true)
   val chatLayout = SharedPreference(
     get = fun() = ChatLayoutMode.fromText(settings.getString(SHARED_PREFS_CHAT_LAYOUT, ChatLayoutMode.Classic.text)),
@@ -9064,10 +9064,10 @@ data class AppSettings(
         uiChatItemRoundness = 0.75f,
         uiChatItemTail = true,
         uiColorScheme = DefaultTheme.SYSTEM_THEME_NAME,
-        uiDarkColorScheme = DefaultTheme.SIMPLEX.themeName,
+        uiDarkColorScheme = DefaultTheme.DARK.themeName,
         uiCurrentThemeIds = null,
         uiThemes = null,
-        oneHandUI = true,
+        oneHandUI = false,
         chatBottomBar = true,
         uiChatLayout = ChatLayoutMode.Classic,
       )
@@ -9105,7 +9105,7 @@ data class AppSettings(
           uiChatItemRoundness = def.chatItemRoundness.get(),
           uiChatItemTail = def.chatItemTail.get(),
           uiColorScheme = def.currentTheme.get() ?: DefaultTheme.SYSTEM_THEME_NAME,
-          uiDarkColorScheme = def.systemDarkTheme.get() ?: DefaultTheme.SIMPLEX.themeName,
+          uiDarkColorScheme = def.systemDarkTheme.get() ?: DefaultTheme.DARK.themeName,
           uiCurrentThemeIds = def.currentThemeIds.get(),
           uiThemes = def.themeOverrides.get(),
           oneHandUI = def.oneHandUI.get(),

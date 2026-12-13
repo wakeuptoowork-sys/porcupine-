@@ -515,17 +515,18 @@ private fun BoxScope.NewChatSheetFloatingButton(oneHandUI: State<Boolean>, stopp
       .navigationBarsPadding()
       .padding(end = DEFAULT_PADDING, bottom = DEFAULT_PADDING)
       .align(Alignment.BottomEnd)
-      .size(AppBarHeight * fontSizeSqrtMultiplier),
+      .size(56.dp * fontSizeSqrtMultiplier),
+    shape = RoundedCornerShape(16.dp),
     elevation = FloatingActionButtonDefaults.elevation(
-      defaultElevation = 0.dp,
-      pressedElevation = 0.dp,
-      hoveredElevation = 0.dp,
-      focusedElevation = 0.dp,
+      defaultElevation = 4.dp,
+      pressedElevation = 8.dp,
+      hoveredElevation = 6.dp,
+      focusedElevation = 6.dp,
     ),
     backgroundColor = if (!stopped) MaterialTheme.colors.primary else MaterialTheme.colors.secondary,
     contentColor = Color.White
   ) {
-    Icon(painterResource(MR.images.ic_edit_filled), stringResource(MR.strings.add_contact_or_create_group), Modifier.size(22.dp * fontSizeSqrtMultiplier))
+    Icon(painterResource(MR.images.ic_maps_ugc), stringResource(MR.strings.add_contact_or_create_group), Modifier.size(24.dp * fontSizeSqrtMultiplier))
   }
 }
 
@@ -659,9 +660,10 @@ private fun ChatListToolbar(userPickerState: MutableStateFlow<AnimatedViewState>
       if (!shouldShowOnboarding()) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(DEFAULT_SPACE_AFTER_ICON)) {
           Text(
-            stringResource(MR.strings.your_chats),
-            color = MaterialTheme.colors.onBackground,
-            fontWeight = FontWeight.SemiBold,
+            stringResource(MR.strings.app_name),
+            color = if (isInDarkTheme()) MaterialTheme.colors.onBackground else MaterialTheme.colors.primary,
+            fontWeight = FontWeight.Bold,
+            fontSize = 22.sp,
           )
           SubscriptionStatusIndicator(
             click = {
