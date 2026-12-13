@@ -16,7 +16,7 @@
     <string name="chat_item_ttl_month">1 місяць</string>
     <string name="learn_more_about_address">Про SimpleX-адресу</string>
     <string name="one_time_link_short">1-разове посилання</string>
-    <string name="about_simplex_chat">Про SimpleX Chat</string>
+    <string name="about_simplex_chat">Про Porcupine</string>
     <string name="v4_3_improved_server_configuration_desc">Додавайте сервери, скануючи QR-коди.</string>
     <string name="users_delete_all_chats_deleted">Усі чати та повідомлення будуть видалені - цю дію неможливо скасувати!</string>
     <string name="allow_calls_only_if">Дозволити дзвінки тільки за умови, що ваш контакт дозволяє їх.</string>
@@ -108,7 +108,7 @@
     <string name="attach">Прикріпити</string>
     <string name="audio_video_calls">Аудіо/відео дзвінки</string>
     <string name="calls_prohibited_with_this_contact">Аудіо/відео дзвінки заборонені.</string>
-    <string name="app_name" translatable="false">SimpleX</string>
+    <string name="app_name" translatable="false">Porcupine</string>
     <string name="both_you_and_your_contact_can_make_calls">Як ви, так і ваш контакт можуть здійснювати дзвінки.</string>
     <string name="thousand_abbreviation">тис.</string>
     <string name="connect_via_contact_link">Підключитися через адресу контакту?</string>
@@ -330,10 +330,10 @@
     <string name="scan_code_from_contacts_app">Скануйте код безпеки з додатка вашого контакту.</string>
     <string name="smp_servers_invalid_address">Невірна адреса сервера!</string>
     <string name="smp_servers_check_address">Перевірте адресу сервера і спробуйте ще раз.</string>
-    <string name="install_simplex_chat_for_terminal">Встановити SimpleX Chat для терміналу</string>
+    <string name="install_simplex_chat_for_terminal">Встановити Porcupine для терміналу</string>
     <string name="contribute">Внести вклад</string>
     <string name="rate_the_app">Оцініть додаток</string>
-    <string name="using_simplex_chat_servers">Використання серверів SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Використання серверів Porcupine.</string>
     <string name="how_to">Як користуватися</string>
     <string name="callstatus_calling">дзвінок…</string>
     <string name="callstatus_missed">пропущений виклик</string>
@@ -347,7 +347,7 @@
     <string name="icon_descr_expand_role">Розгорнути вибір ролі</string>
     <string name="chat_preferences_yes">так</string>
     <string name="contact_preferences">Налаштування контакту</string>
-    <string name="v4_2_security_assessment_desc">Безпека SimpleX Chat була перевірена компанією Trail of Bits.</string>
+    <string name="v4_2_security_assessment_desc">Безпека Porcupine була перевірена компанією Trail of Bits.</string>
     <string name="v4_3_irreversible_message_deletion_desc">Ваші контакти можуть дозволити остаточне видалення повідомлень.</string>
     <string name="database_will_be_encrypted">База даних буде зашифрована.</string>
     <string name="keychain_error">Помилка сховища ключів</string>
@@ -379,7 +379,7 @@
     <string name="display_name__field">Ім\'я профілю:</string>
     <string name="callstate_waiting_for_confirmation">очікування підтвердження…</string>
     <string name="encrypted_audio_call">зашифрований e2e аудіовиклик</string>
-    <string name="open_simplex_chat_to_accept_call">Відкрийте SimpleX Chat для прийняття виклику</string>
+    <string name="open_simplex_chat_to_accept_call">Відкрийте Porcupine для прийняття виклику</string>
     <string name="status_e2e_encrypted">e2e зашифровано</string>
     <string name="icon_descr_speaker_off">Динамік вимкнено</string>
     <string name="icon_descr_call_pending_sent">Очікування виклику</string>
@@ -389,7 +389,7 @@
     <string name="your_privacy">Конфіденційність</string>
     <string name="settings_section_title_settings">Налаштування</string>
     <string name="settings_section_title_help">Допомога</string>
-    <string name="settings_section_title_support">Підтримайте SimpleX Chat</string>
+    <string name="settings_section_title_support">Підтримайте Porcupine</string>
     <string name="stop_chat_to_export_import_or_delete_chat_database">Зупиніть чат, щоб експортувати, імпортувати або видалити базу даних чату. Ви не зможете отримувати та надсилати повідомлення, поки чат зупинено.</string>
     <string name="error_deleting_database">Помилка видалення бази даних чату</string>
     <string name="notifications_will_be_hidden">Сповіщення будуть доставлятися лише до зупинки додатка!</string>
@@ -556,8 +556,8 @@
     <string name="only_stored_on_members_devices">(зберігається лише на пристроях учасників групи)</string>
     <string name="toast_permission_denied">Доступ відхилено!</string>
     <string name="use_camera_button">Камера</string>
-    <string name="thank_you_for_installing_simplex">Дякуємо за установку SimpleX Chat!</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Якщо ви отримали запрошення від SimpleX Chat, ви можете відкрити його у вашому браузері:</string>
+    <string name="thank_you_for_installing_simplex">Дякуємо за установку Porcupine!</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Якщо ви отримали запрошення від Porcupine, ви можете відкрити його у вашому браузері:</string>
     <string name="clear_chat_menu_action">Очистити</string>
     <string name="delete_contact_menu_action">Видалити</string>
     <string name="delete_group_menu_action">Видалити</string>
@@ -586,7 +586,7 @@
     <string name="smp_servers_enter_manually">Ввести сервер вручну</string>
     <string name="smp_servers_your_server_address">Адреса вашого сервера</string>
     <string name="smp_servers_per_user">Сервери для нових підключень до вашого поточного профілю</string>
-    <string name="use_simplex_chat_servers__question">Використовувати сервери SimpleX Chat?</string>
+    <string name="use_simplex_chat_servers__question">Використовувати сервери Porcupine?</string>
     <string name="enter_one_ICE_server_per_line">Сервери ICE (один на рядок)</string>
     <string name="error_saving_ICE_servers">Помилка збереження серверів ICE</string>
     <string name="network_use_onion_hosts_required_desc">.Onion-хости будуть обов\'язковими для підключення. \nЗверніть увагу: ви не зможете підключитися до серверів без адреси .onion.</string>
@@ -976,9 +976,9 @@
     <string name="enter_welcome_message_optional">Введіть текст привітання... (необов\'язково)</string>
     <string name="save_settings_question">Зберегти налаштування?</string>
     <string name="save_auto_accept_settings">Зберегти налаштування адреси SimpleX</string>
-    <string name="email_invite_body">Привіт! \nПриєднуйтесь до мене через SimpleX Chat: %s</string>
+    <string name="email_invite_body">Привіт! \nПриєднуйтесь до мене через Porcupine: %s</string>
     <string name="invite_friends">Запросити друзів</string>
-    <string name="email_invite_subject">Давайте говорити в SimpleX Chat</string>
+    <string name="email_invite_subject">Давайте говорити в Porcupine</string>
     <string name="continue_to_next_step">Продовжити</string>
     <string name="callstate_received_answer">отримано відповідь…</string>
     <string name="callstate_received_confirmation">отримано підтвердження…</string>
@@ -1117,7 +1117,7 @@
     <string name="stop_file__action">Зупинити відправлення файлу</string>
     <string name="stop_snd_file__title">Зупинити відправлення файлу?</string>
     <string name="create_group">Створити секретну групу</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Ви можете <font color="#0088ff">підключитися до розробників SimpleX Chat, щоб задати будь-які питання і отримувати оновлення</font>.]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Ви можете <font color="#0088ff">підключитися до розробників Porcupine, щоб задати будь-які питання і отримувати оновлення</font>.]]></string>
     <string name="desktop_scan_QR_code_from_app_via_scan_QR_code"><![CDATA[💻 на комп\'ютері: скануйте відображений QR-код з додатка за допомогою <b>Сканувати QR-код</b>.]]></string>
     <string name="icon_descr_address">Адреса SimpleX</string>
     <string name="show_QR_code">Показати QR-код</string>
@@ -2032,7 +2032,7 @@
     <string name="or_to_share_privately">Або поділитися приватно</string>
     <string name="onboarding_choose_server_operators">Оператори серверів</string>
     <string name="onboarding_network_operators">Мережеві оператори</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Наприклад, якщо ваш контакт отримує повідомлення через сервер SimpleX Chat, ваш додаток доставлятиме їх через сервер Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">Наприклад, якщо ваш контакт отримує повідомлення через сервер Porcupine, ваш додаток доставлятиме їх через сервер Flux.</string>
     <string name="onboarding_network_operators_configure_via_settings">Ви можете налаштувати сервери за допомогою налаштувань.</string>
     <string name="operator_conditions_accepted">Прийняті умови</string>
     <string name="operator_conditions_accepted_for_enabled_operators_on">Умови будуть автоматично прийняті для увімкнених операторів: %s.</string>
@@ -2138,7 +2138,7 @@
     <string name="display_name_accepted_invitation">прийнято запрошення</string>
     <string name="display_name_requested_to_connect">запит на підключення</string>
     <string name="onboarding_network_about_operators">Про операторів</string>
-    <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat та Flux уклали угоду про включення серверів, що працюють на Flux, до додатку.</string>
+    <string name="onboarding_network_operators_simplex_flux_agreement">Porcupine та Flux уклали угоду про включення серверів, що працюють на Flux, до додатку.</string>
     <string name="sync_connection_desc">Підключення вимагає повторного узгодження шифрування.</string>
     <string name="encryption_renegotiation_in_progress">Виконується повторне узгодження шифрування.</string>
     <string name="sync_connection_confirm">Виправити</string>
@@ -2440,7 +2440,7 @@
     <string name="relay_bar_relays_removed">%1$d перемикачі видалені</string>
     <string name="channel_subscriber_count_singular">%1$d підписник</string>
     <string name="channel_subscriber_count_plural">%1$d підписники</string>
-    <string name="badge_supported_simplex">%1$s підтримував SimpleX Chat. Завершення дії значка %2$s.</string>
+    <string name="badge_supported_simplex">%1$s підтримував Porcupine. Завершення дії значка %2$s.</string>
     <string name="relay_status_accepted">підтверджено</string>
     <string name="relay_status_acknowledged_roster">затверджений список</string>
     <string name="relay_status_active">активний</string>
@@ -2619,8 +2619,8 @@
     <string name="set_channel_simplex_name_footer">Дозвольте людям приєднуватися через ім\'я, зареєстроване з цим посиланням на канал.</string>
     <string name="action_button_channel_link">Посилання</string>
     <string name="operator_use_for_names">Для розпізнавання імен</string>
-    <string name="badge_supports_simplex">%s підтримує SimpleX Chat.</string>
-    <string name="badge_invested">%s інвестував(ла) у краудфандинг SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s підтримує Porcupine.</string>
+    <string name="badge_invested">%s інвестував(ла) у краудфандинг Porcupine.</string>
     <string name="badge_unverified_title">Неперевірений значок</string>
     <string name="badge_unverified_desc">Цей значок не вдалося перевірити, і він може бути несправжнім.</string>
     <string name="badge_unknown_key_desc">Значок підписано ключем, який ця версія додатку не розпізнає. Оновіть додаток, щоб перевірити цей значок.</string>
@@ -2797,7 +2797,7 @@
     <string name="badges_investor_offer_supporter">Інвестуйте від $100 і отримайте безкоштовний значок.</string>
     <string name="badges_investor_offer_legend">Інвестуйте від $1000 і отримайте безкоштовний значок «Легенда».</string>
     <string name="badges_investor_offer_learn_more">Докладніше на Wefunder</string>
-    <string name="v7_1_invest">Станьте співвласником SimpleX Chat! 🚀</string>
+    <string name="v7_1_invest">Станьте співвласником Porcupine! 🚀</string>
     <string name="v7_1_supporter_badge_title">Значки прихильників</string>
     <string name="v7_1_supporter_badge_descr">Більші файли доступні довше.</string>
     <string name="v7_1_supporter_badge_get">Підтримайте SimpleX і отримайте значок.</string>

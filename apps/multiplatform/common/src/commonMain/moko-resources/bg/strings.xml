@@ -32,7 +32,7 @@
     <string name="abort_switch_receiving_address_desc">Промяната на адреса ще бъде прекъсната. Ще се използва старият адрес за получаване.</string>
     <string name="accept_contact_button">Приеми</string>
     <string name="accept_contact_incognito_button">Приеми инкогнито</string>
-    <string name="about_simplex_chat">За SimpleX Chat</string>
+    <string name="about_simplex_chat">За Porcupine</string>
     <string name="smp_servers_add_to_another_device">Добави към друго устройство</string>
     <string name="network_settings">Разширени мрежови настройки</string>
     <string name="about_simplex">За SimpleX</string>
@@ -47,7 +47,7 @@
     <string name="accept_feature">Приеми</string>
     <string name="color_primary_variant">Допълнителен акцент</string>
     <string name="v4_2_group_links_desc">Админите могат да създадат линкове за присъединяване към групи.</string>
-    <string name="open_simplex_chat_to_accept_call">Отворете SimpleX Chat, за да приемете повикването</string>
+    <string name="open_simplex_chat_to_accept_call">Отворете Porcupine, за да приемете повикването</string>
     <string name="v4_6_audio_video_calls_descr">Поддръжка на bluetooth и други подобрения.</string>
     <string name="relay_server_protects_ip">Relay сървърът защитава вашия IP адрес, но може да наблюдава продължителността на разговора.</string>
     <string name="periodic_notifications_desc">Приложението изтегля нови съобщения периодично - това използва няколко процента от батерията на ден. Приложението не използва push известия — данни от вашето устройство не се изпращат до сървърите.</string>
@@ -103,7 +103,7 @@
     <string name="callstatus_calling">повикване…</string>
     <string name="notifications_mode_service_desc">Услугата във фонов режим винаги работи – известията ще се показват веднага щом съобщенията са налични.</string>
     <string name="it_can_disabled_via_settings_notifications_still_shown"><![CDATA[<b>Може да бъде деактивирано през настройките</b> – известията ще продължат да се показват, докато приложението работи.]]></string>
-    <string name="ntf_channel_calls">SimpleX Chat разговори</string>
+    <string name="ntf_channel_calls">Porcupine разговори</string>
     <string name="notifications_mode_periodic">Започва периодично</string>
     <string name="database_initialization_error_title">Базата данни не може да се стартира</string>
     <string name="notification_preview_somebody">Контактът е скрит:</string>
@@ -415,7 +415,7 @@
     <string name="v5_1_custom_themes_descr">Персонализирайте и споделяйте цветови теми.</string>
     <string name="custom_time_unit_days">дни</string>
     <string name="choose_file_title">Избери файл</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Ако сте получили линк за покана за SimpleX Chat, можете да го отворите във вашия браузър:</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Ако сте получили линк за покана за Porcupine, можете да го отворите във вашия браузър:</string>
     <string name="desktop_scan_QR_code_from_app_via_scan_QR_code"><![CDATA[💻 настолно устройство: сканирай показания QR код от приложението чрез <b>Сканирай QR код</b>.]]></string>
     <string name="delete_pending_connection__question">Изтрий линк за чакаща връзка?</string>
     <string name="icon_descr_email">Електронна поща</string>
@@ -623,7 +623,7 @@
     <string name="group_members_can_send_dms">Членовете могат да изпращат лични съобщения.</string>
     <string name="icon_descr_help">помощ</string>
     <string name="settings_section_title_help">Помощ</string>
-    <string name="email_invite_body">Здравей, \nСвържи се с мен през SimpleX Chat: %s</string>
+    <string name="email_invite_body">Здравей, \nСвържи се с мен през Porcupine: %s</string>
     <string name="group_members_can_add_message_reactions">Членовете могат да добавят реакции към съобщенията.</string>
     <string name="group_members_can_delete">Членовете могат необратимо да изтриват изпратените съобщения. (24 часа)</string>
     <string name="group_members_can_send_voice">Членовете могат да изпращат гласови съобщения.</string>
@@ -736,7 +736,7 @@
     <string name="in_reply_to">В отговор на</string>
     <string name="gallery_image_button">Изображение</string>
     <string name="how_to">Информация</string>
-    <string name="install_simplex_chat_for_terminal">Инсталирай SimpleX Chat за терминал</string>
+    <string name="install_simplex_chat_for_terminal">Инсталирай Porcupine за терминал</string>
     <string name="how_it_works">Как работи</string>
     <string name="ignore">Игнорирай</string>
     <string name="button_add_members">Покани членове</string>
@@ -771,7 +771,7 @@
     <string name="network_use_onion_hosts_required_desc">За свързване ще са необходими Onion хостове. \nМоля, обърнете внимание: няма да можете да се свържете със сървърите без .onion адрес.</string>
     <string name="network_use_onion_hosts_prefer_desc">Ще се използват Onion хостове, когато са налични.</string>
     <string name="network_use_onion_hosts_no_desc">Няма се използват Onion хостове.</string>
-    <string name="email_invite_subject">Нека да поговорим в SimpleX Chat</string>
+    <string name="email_invite_subject">Нека да поговорим в Porcupine</string>
     <string name="password_to_show">Парола за показване</string>
     <string name="onboarding_notifications_mode_off">Когато приложението работи</string>
     <string name="onboarding_notifications_mode_periodic">Периодично</string>
@@ -1052,7 +1052,7 @@
     <string name="set_group_preferences">Задай групови настройки</string>
     <string name="share_image">Сподели медия…</string>
     <string name="simplex_address">SimpleX адрес</string>
-    <string name="v4_2_security_assessment_desc">Сигурността на SimpleX Chat беше одитирана от Trail of Bits.</string>
+    <string name="v4_2_security_assessment_desc">Сигурността на Porcupine беше одитирана от Trail of Bits.</string>
     <string name="settings_restart_app">Рестартиране</string>
     <string name="settings_shutdown">Изключване</string>
     <string name="restart_the_app_to_create_a_new_chat_profile">Рестартирайте приложението, за да създадете нов чат профил.</string>
@@ -1073,7 +1073,7 @@
     <string name="sender_may_have_deleted_the_connection_request">Подателят може да е изтрил заявката за връзка.</string>
     <string name="error_smp_test_server_auth">Сървърът изисква оторизация за създаване на опашки, проверете паролата</string>
     <string name="error_xftp_test_server_auth">Сървърът изисква оторизация за качване, проверете паролата</string>
-    <string name="ntf_channel_messages">SimpleX Chat съобщения</string>
+    <string name="ntf_channel_messages">Porcupine съобщения</string>
     <string name="save_verb">Запази</string>
     <string name="search_verb">Търсене</string>
     <string name="sent_message">Изпратено съобщение</string>
@@ -1109,7 +1109,7 @@
     <string name="language_system">Системен</string>
     <string name="color_title">Заглавие</string>
     <string name="alert_message_no_group">Тази група вече не съществува.</string>
-    <string name="settings_section_title_support">Подкрепете SimpleX Chat</string>
+    <string name="settings_section_title_support">Подкрепете Porcupine</string>
     <string name="contact_sent_large_file">Вашият контакт изпрати файл, който е по-голям от поддържания в момента максимален размер (%1$s).</string>
     <string name="in_developing_desc">Тази функция все още не се поддържа. Опитайте следващата версия.</string>
     <string name="images_limit_title">Твърде много изображения!</string>
@@ -1138,7 +1138,7 @@
     <string name="database_initialization_error_desc">Базата данни не работи правилно. Докоснете, за да научите повече</string>
     <string name="image_decoding_exception_desc">Изображението не може да бъде декодирано. Моля, опитайте с друго изображение или се свържете с разработчиците.</string>
     <string name="chat_help_tap_button">Докосни бутона</string>
-    <string name="thank_you_for_installing_simplex">Благодарим Ви, че инсталирахте SimpleX Chat!</string>
+    <string name="thank_you_for_installing_simplex">Благодарим Ви, че инсталирахте Porcupine!</string>
     <string name="save_and_notify_contacts">Запази и уведоми контактите</string>
     <string name="la_mode_system">Системна</string>
     <string name="alert_text_msg_bad_id">Неправилно ID на следващото съобщение (по-малко или еднакво с предишното). \nТова може да се случи поради някаква грешка или когато връзката е компрометирана.</string>
@@ -1152,8 +1152,8 @@
     <string name="your_settings">Настройки</string>
     <string name="your_simplex_contact_address">SimpleX адрес</string>
     <string name="smp_servers_use_server_for_new_conn">Използвай за нови връзки</string>
-    <string name="use_simplex_chat_servers__question">Използвай сървърите на SimpleX Chat?</string>
-    <string name="using_simplex_chat_servers">Използват се сървърите на SimpleX Chat.</string>
+    <string name="use_simplex_chat_servers__question">Използвай сървърите на Porcupine?</string>
+    <string name="using_simplex_chat_servers">Използват се сървърите на Porcupine.</string>
     <string name="your_ICE_servers">Вашите ICE сървъри</string>
     <string name="network_socks_toggle_use_socks_proxy">Използвай SOCKS прокси</string>
     <string name="network_enable_socks">Използвай SOCKS прокси?</string>
@@ -1245,7 +1245,7 @@
     <string name="connect_plan_you_are_admin">Вие сте админ</string>
     <string name="connect_plan_you_are_owner">Вие сте собственик</string>
     <string name="gallery_video_button">Видео</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Можете да <font color="#0088ff">се свържете с разработчиците на SimpleX Chat, за да задавате въпроси и да получавате актуализации</font>;.]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Можете да <font color="#0088ff">се свържете с разработчиците на Porcupine, за да задавате въпроси и да получавате актуализации</font>;.]]></string>
     <string name="contact_wants_to_connect_with_you">иска да се свърже с вас!</string>
     <string name="your_current_profile">Вашият текущ профил</string>
     <string name="your_profile_is_stored_on_device_and_shared_only_with_contacts_simplex_cannot_see_it">Вашият профил се съхранява на вашето устройство и се споделя само с вашите контакти. SimpleX сървърите не могат да видят вашия профил.</string>
@@ -2032,7 +2032,7 @@
     <string name="simplex_address_or_1_time_link">SimpleX адрес или еднократен линк?</string>
     <string name="create_1_time_link">Създай еднократен линк</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">Приложението защитава вашата поверителност, като използва различни оператори за всеки разговор.</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Например, ако контактът ви получава съобщения чрез SimpleX Chat сървър, приложението ви ще ги достави чрез Flux сървър.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">Например, ако контактът ви получава съобщения чрез Porcupine сървър, приложението ви ще ги достави чрез Flux сървър.</string>
     <string name="onboarding_choose_server_operators">Сървърни оператори</string>
     <string name="onboarding_network_operators">Мрежови оператори</string>
     <string name="operator_conditions_accepted_for_enabled_operators_on">Условията ще бъдат автоматично приети за активираните оператори на: %s.</string>
@@ -2158,7 +2158,7 @@
     <string name="business_address">Бизнес адрес</string>
     <string name="leave_chat_question">Напусни чата?</string>
     <string name="appearance_bars_blur_radius">Размазване</string>
-    <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat и Flux сключиха споразумение за включване на управлявани от Flux сървъри в приложението.</string>
+    <string name="onboarding_network_operators_simplex_flux_agreement">Porcupine и Flux сключиха споразумение за включване на управлявани от Flux сървъри в приложението.</string>
     <string name="operator_conditions_will_be_applied"><![CDATA[Тези условия ще се прилагат и за: <b>%s</b>.]]></string>
     <string name="operators_conditions_will_also_apply"><![CDATA[Тези условия ще се прилагат и за: <b>%s</b>.]]></string>
     <string name="operator_open_conditions">Отвори условията</string>
@@ -2213,7 +2213,7 @@
     <string name="bio_too_large">Биографията е твърде дълга</string>
     <string name="block_members_for_all_question">Блокиране на членовете за всички?</string>
     <string name="chat_banner_business_connection">Бизнес връзка</string>
-    <string name="onboarding_conditions_by_using_you_agree">С използването на SimpleX Chat вие се съгласявате със:\n- изпращане само на легално съдържание в публични групи.\n- уважение към другите потребители – без спам.</string>
+    <string name="onboarding_conditions_by_using_you_agree">С използването на Porcupine вие се съгласявате със:\n- изпращане само на легално съдържание в публични групи.\n- уважение към другите потребители – без спам.</string>
     <string name="context_user_picker_cant_change_profile_alert_title">Промяната на профила е невъзможна</string>
     <string name="cant_send_message_generic">съобщенията не могат да бъдат изпратени</string>
     <string name="v6_4_1_new_interface_languages_descr">Каталонски, индонезийски, румънски и виетнамски - благодарение на нашите потребители!</string>

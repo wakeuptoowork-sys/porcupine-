@@ -31,7 +31,7 @@
     <string name="onboarding_network_about_operators">Om operatører</string>
     <string name="about_simplex">Om SimpleX</string>
     <string name="learn_more_about_address">Om SimpleX-adressen</string>
-    <string name="about_simplex_chat">Om SimpleX Chat</string>
+    <string name="about_simplex_chat">Om Porcupine</string>
     <string name="above_then_preposition_continuation">over, så:</string>
     <string name="color_primary">Farveaccent</string>
     <string name="accept_contact_button">Acceptere</string>
@@ -360,14 +360,14 @@
     <string name="database_initialization_error_title">Kan ikke initialisere databasen</string>
     <string name="database_initialization_error_desc">Databasen fungerer ikke korrekt. Tryk for at få mere at vide.</string>
     <string name="xiaomi_ignore_battery_optimization"><![CDATA[<b>Xiaomi-enheder</b>: Aktiver venligst Autostart i systemindstillingerne for at notifikationer kan fungere.]]></string>
-    <string name="simplex_service_notification_title">SimpleX Chat-tjeneste</string>
+    <string name="simplex_service_notification_title">Porcupine-tjeneste</string>
     <string name="simplex_service_notification_text">Modtager beskeder…</string>
     <string name="call_service_notification_audio_call">Lydopkald</string>
     <string name="call_service_notification_video_call">Videoopkald</string>
     <string name="call_service_notification_end_call">Afslut opkald</string>
     <string name="hide_notification">Skjul</string>
-    <string name="ntf_channel_messages">SimpleX Chat beskeder</string>
-    <string name="ntf_channel_calls">SimpleX Chat opkalder</string>
+    <string name="ntf_channel_messages">Porcupine beskeder</string>
+    <string name="ntf_channel_calls">Porcupine opkalder</string>
     <string name="settings_notifications_mode_title">Notifikationstjeneste</string>
     <string name="settings_notification_preview_mode_title">Vis forhåndsvisning</string>
     <string name="settings_notification_preview_title">Forhåndsvisning af notifikationer</string>
@@ -872,7 +872,7 @@
     <string name="relay_bar_relays_removed">%1$d relays fjernet</string>
     <string name="channel_subscriber_count_singular">%1$d abonnent</string>
     <string name="channel_subscriber_count_plural">%1$d abonnenter</string>
-    <string name="badge_supported_simplex">%1$s støttede SimpleX Chat. Mærket udløb den %2$s.</string>
+    <string name="badge_supported_simplex">%1$s støttede Porcupine. Mærket udløb den %2$s.</string>
     <string name="relay_status_accepted">accepteret</string>
     <string name="v7_0_channels_contributors">Tilføj bidragsydere.</string>
     <string name="add_description">Tilføj beskrivelse</string>

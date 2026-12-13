@@ -97,7 +97,7 @@
     <string name="you_accepted_connection">Aceitou a ligação</string>
     <string name="about_simplex">Sobre o SimpleX</string>
     <string name="network_settings">Definições de rede avançadas</string>
-    <string name="about_simplex_chat">Sobre o SimpleX Chat</string>
+    <string name="about_simplex_chat">Sobre o Porcupine</string>
     <string name="above_then_preposition_continuation">acima e depois:</string>
     <string name="users_delete_all_chats_deleted">Todas as conversas e mensagens serão eliminadas - esta ação não pode ser revertida!</string>
     <string name="all_group_members_will_remain_connected">Todos os membros do grupo permanecerão ligados.</string>
@@ -262,7 +262,7 @@
     <string name="error_changing_role">Erro ao alterar função</string>
     <string name="chat_preferences_contact_allows">O contacto permite</string>
     <string name="chat_preferences">Preferências de conversa</string>
-    <string name="app_name" translatable="false">SimpleX</string>
+    <string name="app_name" translatable="false">Porcupine</string>
     <string name="thousand_abbreviation">mil</string>
     <string name="connect_via_contact_link">Ligar através do endereço de contacto?</string>
     <string name="connect_via_invitation_link">Ligar através de link de utilização única?</string>
@@ -362,7 +362,7 @@
     <string name="description_you_shared_one_time_link_incognito">partilhou um link de utilização única em modo anónimo</string>
     <string name="invalid_connection_link">Link de ligação inválido</string>
     <string name="save_verb">Guardar</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Se recebeu um link de convite do SimpleX Chat, pode abri-lo no seu navegador:</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Se recebeu um link de convite do Porcupine, pode abri-lo no seu navegador:</string>
     <string name="group_invitation_tap_to_join_incognito">Toque para juntar-se em modo anónimo</string>
     <string name="save_passphrase_in_keychain">Guardar frase-chave na Keystore</string>
     <string name="save_auto_accept_settings">Guardar definições de endereço do SimpleX</string>
@@ -507,16 +507,16 @@
     <string name="v4_2_auto_accept_contact_requests_desc">Com mensagem de boas-vindas opcional.</string>
     <string name="simplex_link_connection">via %1$s</string>
     <string name="you_are_already_connected_to_vName_via_this_link">Já está ligado a %1$s.</string>
-    <string name="simplex_service_notification_title">Serviço do SimpleX Chat</string>
+    <string name="simplex_service_notification_title">Serviço do Porcupine</string>
     <string name="large_file">Ficheiro grande!</string>
     <string name="icon_descr_image_snd_complete">Imagem enviada</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Pode <font color="#0088ff">ligar-se aos programadores do SimpleX Chat para colocar quaisquer dúvidas e receber atualizações</font>.]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Pode <font color="#0088ff">ligar-se aos programadores do Porcupine para colocar quaisquer dúvidas e receber atualizações</font>.]]></string>
     <string name="gallery_image_button">Imagem</string>
     <string name="gallery_video_button">Vídeo</string>
     <string name="icon_descr_address">Endereço SimpleX</string>
     <string name="icon_descr_simplex_team">Equipa SimpleX</string>
     <string name="learn_more">Saber mais</string>
-    <string name="email_invite_subject">Vamos conversar no SimpleX Chat</string>
+    <string name="email_invite_subject">Vamos conversar no Porcupine</string>
     <string name="icon_descr_video_off">Vídeo desligado</string>
     <string name="integrity_msg_skipped">%1$d mensagem(ns) ignorada(s)</string>
     <string name="alert_text_decryption_error_too_many_skipped">%1$d mensagens ignoradas.</string>
@@ -553,7 +553,7 @@
     <string name="message_delivery_error_desc">É muito provável que este contacto tenha eliminado a ligação consigo.</string>
     <string name="onboarding_notifications_mode_subtitle">Como afeta a bateria</string>
     <string name="settings_section_title_help">Ajuda</string>
-    <string name="settings_section_title_support">Apoiar o SimpleX Chat</string>
+    <string name="settings_section_title_support">Apoiar o Porcupine</string>
     <string name="settings_experimental_features">Funcionalidades experimentais</string>
     <string name="settings_section_title_themes">Temas</string>
     <string name="theme_dark">Escuro</string>
@@ -797,7 +797,7 @@
     <string name="remote_ctrl_error_disconnected">O computador foi desligado</string>
     <string name="migrate_to_device_download_failed">Falha na transferência</string>
     <string name="disable_notifications_button">Desativar notificações</string>
-    <string name="open_simplex_chat_to_accept_call">Abra o SimpleX Chat para aceitar a chamada</string>
+    <string name="open_simplex_chat_to_accept_call">Abra o Porcupine para aceitar a chamada</string>
     <string name="receipts_contacts_enable_keep_overrides">Ativar (manter sobreposições)</string>
     <string name="info_row_created_at">Criado em</string>
     <string name="feature_enabled_for">Ativo para</string>
@@ -1334,8 +1334,8 @@
     <string name="call_service_notification_video_call">Videochamada</string>
     <string name="call_service_notification_end_call">Terminar chamada</string>
     <string name="hide_notification">Ocultar</string>
-    <string name="ntf_channel_messages">Mensagens do SimpleX Chat</string>
-    <string name="ntf_channel_calls">Chamadas do SimpleX Chat</string>
+    <string name="ntf_channel_messages">Mensagens do Porcupine</string>
+    <string name="ntf_channel_calls">Chamadas do Porcupine</string>
     <string name="notifications_mode_off">Executa quando a aplicação está aberta</string>
     <string name="notification_display_mode_hidden_desc">Ocultar contacto e mensagem</string>
     <string name="error_showing_desktop_notification">Erro ao mostrar a notificação, contacte os programadores.</string>
@@ -1625,7 +1625,7 @@
     <string name="camera_not_available">Câmara não disponível</string>
     <string name="from_gallery_button">Da Galeria</string>
     <string name="choose_file_title">Escolher um ficheiro</string>
-    <string name="thank_you_for_installing_simplex">Obrigado por instalar o SimpleX Chat!</string>
+    <string name="thank_you_for_installing_simplex">Obrigado por instalar o Porcupine!</string>
     <string name="to_start_a_new_chat_help_header">Para iniciar uma nova conversa</string>
     <string name="add_contact_button_to_create_link_or_connect_via_link"><![CDATA[<b>Adicionar contacto</b>: para criar um novo link de convite ou ligar-se através de um link recebido.]]></string>
     <string name="create_group_button_to_create_new_group"><![CDATA[<b>Criar grupo</b>: para criar um novo grupo.]]></string>
@@ -1716,12 +1716,12 @@
     <string name="smp_servers_per_user">Os servidores para novas ligações do seu perfil de conversa atual</string>
     <string name="media_and_file_servers">Servidores de multimédia e ficheiros</string>
     <string name="subscription_percentage">Mostrar percentagem</string>
-    <string name="install_simplex_chat_for_terminal">Instalar o SimpleX Chat para terminal</string>
+    <string name="install_simplex_chat_for_terminal">Instalar o Porcupine para terminal</string>
     <string name="reset_all_hints">Repor todas as dicas</string>
     <string name="star_on_github">Dar uma estrela no GitHub</string>
     <string name="rate_the_app">Avaliar a aplicação</string>
-    <string name="use_simplex_chat_servers__question">Usar os servidores do SimpleX Chat?</string>
-    <string name="using_simplex_chat_servers">A utilizar os servidores do SimpleX Chat.</string>
+    <string name="use_simplex_chat_servers__question">Usar os servidores do Porcupine?</string>
+    <string name="using_simplex_chat_servers">A utilizar os servidores do Porcupine.</string>
     <string name="how_to">Como</string>
     <string name="how_to_use_your_servers">Como utilizar os seus servidores</string>
     <string name="saved_ICE_servers_will_be_removed">Os servidores WebRTC ICE guardados serão removidos.</string>
@@ -1796,7 +1796,7 @@
     <string name="address_welcome_message">Mensagem de boas-vindas</string>
     <string name="enter_welcome_message_optional">Introduza a mensagem de boas-vindas… (opcional)</string>
     <string name="invite_friends">Convidar amigos</string>
-    <string name="email_invite_body">Olá!\nLigue-se a mim através do SimpleX Chat: %s</string>
+    <string name="email_invite_body">Olá!\nLigue-se a mim através do Porcupine: %s</string>
     <string name="for_social_media">Para redes sociais</string>
     <string name="or_to_share_privately">Ou partilhe em privado</string>
     <string name="simplex_address_or_1_time_link">Endereço SimpleX ou link de utilização única?</string>
@@ -1882,10 +1882,10 @@
     <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">Política de privacidade e condições de utilização.</string>
     <string name="onboarding_choose_server_operators">Operadores de servidores</string>
     <string name="onboarding_network_operators">Operadores de rede</string>
-    <string name="onboarding_network_operators_simplex_flux_agreement">O SimpleX Chat e a Flux fizeram um acordo para incluir servidores operados pela Flux na aplicação.</string>
+    <string name="onboarding_network_operators_simplex_flux_agreement">O Porcupine e a Flux fizeram um acordo para incluir servidores operados pela Flux na aplicação.</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">A aplicação protege a sua privacidade ao usar operadores diferentes em cada conversa.</string>
     <string name="onboarding_network_operators_cant_see_who_talks_to_whom">Quando mais do que um operador está ativado, nenhum deles tem metadados para saber quem comunica com quem.</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">Por exemplo, se o seu contacto receber mensagens através de um servidor SimpleX Chat, a sua aplicação entregá-las-á através de um servidor Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">Por exemplo, se o seu contacto receber mensagens através de um servidor Porcupine, a sua aplicação entregá-las-á através de um servidor Flux.</string>
     <string name="how_it_helps_privacy">Como ajuda a privacidade</string>
     <string name="onboarding_network_operators_configure_via_settings">Pode configurar os servidores nas definições.</string>
     <string name="onboarding_your_network">A sua rede</string>
@@ -2425,7 +2425,7 @@
     <string name="whats_new">Novidades</string>
     <string name="whats_new_read_more">Ler mais</string>
     <string name="v4_2_security_assessment">Avaliação de segurança</string>
-    <string name="v4_2_security_assessment_desc">A segurança do SimpleX Chat foi auditada pela Trail of Bits.</string>
+    <string name="v4_2_security_assessment_desc">A segurança do Porcupine foi auditada pela Trail of Bits.</string>
     <string name="v4_3_irreversible_message_deletion">Eliminação irreversível de mensagens</string>
     <string name="v4_3_improved_server_configuration">Configuração de servidor melhorada</string>
     <string name="v4_3_improved_privacy_and_security_desc">Ocultar o ecrã da aplicação nas aplicações recentes.</string>
@@ -2865,9 +2865,9 @@
     <string name="tray_tooltip_unread">SimpleX — %d por ler</string>
     <string name="appearance_minimize_to_tray">Fechar para a barra de estado</string>
     <string name="appearance_minimize_to_tray_desc">Funciona em segundo plano para receber mensagens</string>
-    <string name="badge_supports_simplex">%s apoia o SimpleX Chat.</string>
-    <string name="badge_supported_simplex">%1$s apoiou o SimpleX Chat. O distintivo expirou em %2$s.</string>
-    <string name="badge_invested">%s investiu no financiamento colaborativo do SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s apoia o Porcupine.</string>
+    <string name="badge_supported_simplex">%1$s apoiou o Porcupine. O distintivo expirou em %2$s.</string>
+    <string name="badge_invested">%s investiu no financiamento colaborativo do Porcupine.</string>
     <string name="badge_unverified_title">Distintivo não verificado</string>
     <string name="badge_unverified_desc">Não foi possível verificar este distintivo, pelo que pode não ser genuíno.</string>
     <string name="badge_unknown_key_title">Não é possível verificar o distintivo</string>
@@ -3048,7 +3048,7 @@
     <string name="v7_1_supporter_badge_descr">Ficheiros maiores disponíveis por mais tempo.</string>
     <string name="whats_new_learn_more">Saber mais.</string>
     <string name="badges_investor_offer_learn_more">Aprenda mais no Wefunder</string>
-    <string name="v7_1_invest">Seja dono de uma parte do SimpleX Chat! 🚀</string>
+    <string name="v7_1_invest">Seja dono de uma parte do Porcupine! 🚀</string>
     <string name="v7_1_channels">Canais mais seguros</string>
     <string name="v7_1_simplex_names_descr">O registo abre a 12 de dezembro.</string>
     <string name="v7_1_simplex_names_open_descr">O registo está aberto.</string>

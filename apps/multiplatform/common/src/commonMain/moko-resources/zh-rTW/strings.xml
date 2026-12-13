@@ -8,7 +8,7 @@
     <string name="chat_item_ttl_day">1 天</string>
     <string name="chat_item_ttl_month">1 個月</string>
     <string name="accept_contact_button">接受</string>
-    <string name="about_simplex_chat">關於 SimpleX Chat</string>
+    <string name="about_simplex_chat">關於 Porcupine</string>
     <string name="accept_connection_request__question">接受連接請求？</string>
     <string name="callstatus_accepted">已接受通話</string>
     <string name="network_enable_socks_info">要在端口啟用 SOCKS 代理伺服器嗎 %d？在啟用這個選項之前，必須先啟用代理伺服器。</string>
@@ -59,7 +59,7 @@
     <string name="share_invitation_link">分享一次性連結</string>
     <string name="chat_with_the_founder">傳送問題和想法給開發者</string>
     <string name="how_to_use_simplex_chat">如何使用</string>
-    <string name="install_simplex_chat_for_terminal">使用終端機安裝 SimpleX Chat</string>
+    <string name="install_simplex_chat_for_terminal">使用終端機安裝 Porcupine</string>
     <string name="app_version_title">應用程式版本</string>
     <string name="all_your_contacts_will_remain_connected">你的所有聯絡人會保持連接。</string>
     <string name="app_version_code">應用程式建構：%s</string>
@@ -166,7 +166,7 @@
     <string name="add_contact_or_create_group">開啟新的對話</string>
     <string name="create_group">建立私密群組</string>
     <string name="chat_help_tap_button">點擊按鈕</string>
-    <string name="thank_you_for_installing_simplex">感謝你安裝 SimpleX Chat！</string>
+    <string name="thank_you_for_installing_simplex">感謝你安裝 Porcupine！</string>
     <string name="mute_chat">靜音</string>
     <string name="unmute_chat">解除靜音</string>
     <string name="your_settings">你的設定</string>
@@ -224,7 +224,7 @@
     <string name="v4_5_reduced_battery_usage_descr">更多改進即將推出！</string>
     <string name="v4_5_italian_interface">意大利語言界面</string>
     <string name="v4_5_italian_interface_descr">感謝用戶 - 使用 Weblate 的翻譯貢獻！</string>
-    <string name="app_name" translatable="false">SimpleX</string>
+    <string name="app_name" translatable="false">Porcupine</string>
     <string name="thousand_abbreviation">k</string>
     <string name="connect_via_contact_link">透過聯絡人地址連接？</string>
     <string name="connect_via_invitation_link">透過一次性連結連接？</string>
@@ -270,7 +270,7 @@
     <string name="service_notifications">即時通知！</string>
     <string name="service_notifications_disabled">已禁用即時通知功能！</string>
     <string name="database_initialization_error_desc">資料庫目前沒有正常運作。點擊查看更多</string>
-    <string name="ntf_channel_calls">SimpleX Chat 通話來電</string>
+    <string name="ntf_channel_calls">Porcupine 通話來電</string>
     <string name="settings_notifications_mode_title">通知服務</string>
     <string name="settings_notification_preview_mode_title">顯示預覽</string>
     <string name="settings_notification_preview_title">通知預覽</string>
@@ -313,10 +313,10 @@
     <string name="turn_off_battery_optimization"><![CDATA[在下一個對話框中<b>允許它</b>以接收實時通知。]]></string>
     <string name="enter_passphrase_notification_desc">在接收通知之前，請你輸入資料庫的密碼</string>
     <string name="periodic_notifications_desc">應用程式會定期取得新的訊息 — 它每天會消耗百分之幾的電量。應用程式將不使用推送通知 — 你裝置中的數據不會傳送至伺服器。</string>
-    <string name="simplex_service_notification_title">SimpleX Chat 服務</string>
+    <string name="simplex_service_notification_title">Porcupine 服務</string>
     <string name="simplex_service_notification_text">正在接收訊息…</string>
     <string name="hide_notification">隱藏</string>
-    <string name="ntf_channel_messages">SimpleX Chat 訊息</string>
+    <string name="ntf_channel_messages">Porcupine 訊息</string>
     <string name="notifications_mode_off">當應用程式是開啟</string>
     <string name="notifications_mode_periodic">定期啟動</string>
     <string name="notification_preview_mode_message_desc">顯示聯絡人名稱和訊息內容</string>
@@ -457,8 +457,8 @@
     <string name="smp_servers_use_server_for_new_conn">用於新的連接</string>
     <string name="smp_servers_invalid_address">無效的伺服器地址！</string>
     <string name="smp_servers_per_user">此伺服器用於你目前的個人檔案</string>
-    <string name="use_simplex_chat_servers__question">使用 SimpleX Chat 伺服器？</string>
-    <string name="using_simplex_chat_servers">目前使用 SimpleX Chat 伺服器。</string>
+    <string name="use_simplex_chat_servers__question">使用 Porcupine 伺服器？</string>
+    <string name="using_simplex_chat_servers">目前使用 Porcupine 伺服器。</string>
     <string name="how_to">如何</string>
     <string name="configure_ICE_servers">配置 ICE 伺服器</string>
     <string name="saved_ICE_servers_will_be_removed">已儲存的 WebRTC ICE 伺服器將移除。</string>
@@ -487,7 +487,7 @@
     <string name="exit_without_saving">退出並且不儲存記錄</string>
     <string name="create_profile">建立個人檔案</string>
     <string name="callstate_received_confirmation">已確認回應…</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[你可以透過 <font color="#0088ff">連接到 SimpleX Chat 開發人員提出任何問題並同意更新</font>。]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[你可以透過 <font color="#0088ff">連接到 Porcupine 開發人員提出任何問題並同意更新</font>。]]></string>
     <string name="to_start_a_new_chat_help_header">開啟新的對話</string>
     <string name="set_contact_name">設定聯絡人名稱</string>
     <string name="you_invited_a_contact">你已邀請了你的聯絡人</string>
@@ -525,7 +525,7 @@
     <string name="no_call_on_lock_screen">停用</string>
     <string name="icon_descr_call_missed">已錯過通話</string>
     <string name="open_verb">開啟</string>
-    <string name="open_simplex_chat_to_accept_call">開啟 SimpleX Chat 以接受通話</string>
+    <string name="open_simplex_chat_to_accept_call">開啟 Porcupine 以接受通話</string>
     <string name="icon_descr_call_rejected">已拒絕通話</string>
     <string name="show_call_on_lock_screen">顯示</string>
     <string name="icon_descr_call_connecting">連接通話中</string>
@@ -574,7 +574,7 @@
     <string name="voice_messages">語音訊息</string>
     <string name="feature_offered_item_with_param">已提供 %s: %2s</string>
     <string name="v4_2_security_assessment">安全性評估</string>
-    <string name="v4_2_security_assessment_desc">SimpleX Chat 的安全性由 Trail of Bits 審核。</string>
+    <string name="v4_2_security_assessment_desc">Porcupine 的安全性由 Trail of Bits 審核。</string>
     <string name="v4_2_group_links">群組連結</string>
     <string name="v4_5_multiple_chat_profiles">多個個人檔案</string>
     <string name="v4_5_multiple_chat_profiles_descr">不同的名稱、頭像和傳輸隔離。</string>
@@ -631,7 +631,7 @@
     <string name="settings_section_title_device">裝置</string>
     <string name="settings_section_title_help">幫助</string>
     <string name="settings_section_title_settings">設定</string>
-    <string name="settings_section_title_support">幫助 SimpleX Chat</string>
+    <string name="settings_section_title_support">幫助 Porcupine</string>
     <string name="settings_section_title_chats">聊天</string>
     <string name="settings_developer_tools">開發者工具</string>
     <string name="restart_the_app_to_use_imported_chat_database">重新啟動應用程式以匯入對話資料庫。</string>
@@ -1056,7 +1056,7 @@
     <string name="auto_accept_contact">自動接受</string>
     <string name="continue_to_next_step">繼續</string>
     <string name="enter_welcome_message_optional">輸入歡迎訊息… （可選擇的）</string>
-    <string name="email_invite_body">你好！ \n透過 SimpleX Chat 來和我連接吧：%s</string>
+    <string name="email_invite_body">你好！ \n透過 Porcupine 來和我連接吧：%s</string>
     <string name="save_auto_accept_settings">儲存自動接受的設定</string>
     <string name="save_settings_question">儲存設定？</string>
     <string name="invite_friends">邀請朋友</string>
@@ -1104,7 +1104,7 @@
     <string name="your_contacts_will_remain_connected">你的聯絡人會保持連接。</string>
     <string name="all_your_contacts_will_remain_connected_update_sent">你的所有聯絡人會保持連接。更新了的個人檔案將傳送給你的聯絡人。</string>
     <string name="add_address_to_your_profile">新增地址至你的個人檔案，以便你的聯絡人可以與其他人分享。更新了的個人檔案將傳送給你的聯絡人。</string>
-    <string name="email_invite_subject">讓我們在 SimpleX Chat中聊天</string>
+    <string name="email_invite_subject">讓我們在 Porcupine中聊天</string>
     <string name="import_theme_error_desc">確保檔案具有正確的 YAML 語法。匯出主題以獲得主題檔案結構的範例。</string>
     <string name="message_reactions">訊息反應</string>
     <string name="allow_your_contacts_adding_message_reactions">允許你的聯絡人新增訊息互動。</string>
@@ -2357,10 +2357,10 @@
     <string name="onboarding_conditions_private_chats_not_accessible">營運商承諾：\n- 保持獨立\n- 盡量減少中繼資料使用\n- 執行已驗證的開源程式碼</string>
     <string name="onboarding_conditions_by_using_you_agree">你承諾：\n- 只在公開群組中發佈合法內容\n- 尊重其他使用者——不發送垃圾訊息</string>
     <string name="onboarding_conditions_privacy_policy_and_conditions_of_use">私隱政策與使用條件。</string>
-    <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat 與 Flux 達成協議，將 Flux 營運的伺服器納入應用程式。</string>
+    <string name="onboarding_network_operators_simplex_flux_agreement">Porcupine 與 Flux 達成協議，將 Flux 營運的伺服器納入應用程式。</string>
     <string name="onboarding_network_operators_app_will_use_different_operators">應用程式會在每個對話中使用不同營運商，以保護你的私隱。</string>
     <string name="onboarding_network_operators_cant_see_who_talks_to_whom">啟用多於一個營運商時，沒有任何一方擁有足以得知誰與誰通訊的中繼資料。</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">例如，如果你的聯絡人透過 SimpleX Chat 伺服器接收訊息，你的應用程式會透過 Flux 伺服器傳送訊息。</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">例如，如果你的聯絡人透過 Porcupine 伺服器接收訊息，你的應用程式會透過 Flux 伺服器傳送訊息。</string>
     <string name="how_it_helps_privacy">這如何有助於私隱</string>
     <string name="onboarding_network_operators_configure_via_settings">你可以透過設定配置伺服器。</string>
     <string name="onboarding_your_network">你的網路</string>
@@ -2785,9 +2785,9 @@
     <string name="tray_tooltip_unread">SimpleX — %d 則未讀</string>
     <string name="appearance_minimize_to_tray">關閉到系統匣</string>
     <string name="appearance_minimize_to_tray_desc">在背景執行以接收訊息</string>
-    <string name="badge_supports_simplex">%s 支持 SimpleX Chat。</string>
-    <string name="badge_supported_simplex">%1$s 曾支持 SimpleX Chat。此徽章已於 %2$s 過期。</string>
-    <string name="badge_invested">%s 投資了 SimpleX Chat 眾籌。</string>
+    <string name="badge_supports_simplex">%s 支持 Porcupine。</string>
+    <string name="badge_supported_simplex">%1$s 曾支持 Porcupine。此徽章已於 %2$s 過期。</string>
+    <string name="badge_invested">%s 投資了 Porcupine 眾籌。</string>
     <string name="badge_unverified_title">未驗證徽章</string>
     <string name="badge_unverified_desc">無法驗證此徽章，可能並非真實。</string>
     <string name="badge_unknown_key_title">無法驗證徽章</string>
@@ -2965,7 +2965,7 @@
     <string name="badges_investor_offer_supporter">投資 $100 以上即可免費獲得徽章。</string>
     <string name="badges_investor_offer_legend">投資 $1000 以上即可免費獲得傳奇徽章。</string>
     <string name="badges_investor_offer_learn_more">在 Wefunder 上了解更多</string>
-    <string name="v7_1_invest">擁有 SimpleX Chat 的一部分！🚀</string>
+    <string name="v7_1_invest">擁有 Porcupine 的一部分！🚀</string>
     <string name="v7_1_supporter_badge_title">支持者徽章</string>
     <string name="v7_1_supporter_badge_descr">更大的檔案，保留更久。</string>
     <string name="v7_1_supporter_badge_get">支持 SimpleX 並取得徽章。</string>

@@ -26,7 +26,7 @@
     <string name="send_disappearing_message_5_minutes">5 minute</string>
     <string name="about_simplex">Despre SimpleX</string>
     <string name="learn_more_about_address">Despre adresa SimpleX</string>
-    <string name="about_simplex_chat">Despre SimpleX Chat</string>
+    <string name="about_simplex_chat">Despre Porcupine</string>
     <string name="above_then_preposition_continuation">mai sus, apoi:</string>
     <string name="color_primary">Accent</string>
     <string name="accept">Acceptă</string>
@@ -314,14 +314,14 @@
     <string name="chat_theme_set_default_theme">Setează tema implicită</string>
     <string name="theme_simplex">SimpleX</string>
     <string name="system_restricted_background_desc">SimpleX nu poate rula în fundal. Vei primi notificări doar atunci când aplicația rulează.</string>
-    <string name="simplex_service_notification_title">Serviciul SimpleX Chat</string>
+    <string name="simplex_service_notification_title">Serviciul Porcupine</string>
     <string name="icon_descr_address">Adresă SimpleX</string>
     <string name="settings_shutdown">Oprire</string>
     <string name="simplex_links">Linkuri SimpleX</string>
     <string name="simplex_links_are_prohibited_in_group">Linkurile SimpleX sunt interzise.</string>
-    <string name="v4_2_security_assessment_desc">Securitatea SimpleX Chat a fost auditată de Trail of Bits.</string>
-    <string name="ntf_channel_messages">Mesaje SimpleX Chat</string>
-    <string name="ntf_channel_calls">Apeluri SimpleX Chat</string>
+    <string name="v4_2_security_assessment_desc">Securitatea Porcupine a fost auditată de Trail of Bits.</string>
+    <string name="ntf_channel_messages">Mesaje Porcupine</string>
+    <string name="ntf_channel_calls">Apeluri Porcupine</string>
     <string name="simplex_address">Adresă SimpleX</string>
     <string name="core_simplexmq_version">simplexmq: v%s (%2s)</string>
     <string name="simplex_links_not_allowed">Linkurile SimpleX nu sunt permise</string>
@@ -383,7 +383,7 @@
     <string name="connect_via_invitation_link">Vrei să te conectezi printr-un link unic?</string>
     <string name="contact_already_exists">Contactul deja există</string>
     <string name="la_change_app_passcode">Schimbă codul de acces</string>
-    <string name="you_can_turn_on_lock">Puteți activa SimpleX Lock din Setări.</string>
+    <string name="you_can_turn_on_lock">Puteți activa Porcupine Lock din Setări.</string>
     <string name="your_chats">Conversații</string>
     <string name="choose_file_title">Alege un fișier</string>
     <string name="alert_text_connection_pending_they_need_to_be_online_can_delete_and_retry">Persoana ta de contact trebuie să fie online pentru ca procesul de conectare să se finalizeze.\nPoți anula această conexiune și șterge contactul (apoi poți încerca mai târziu cu un link nou).</string>
@@ -853,7 +853,7 @@
     <string name="migrate_from_device_error_exporting_archive">Eroare la exportarea bazei de date a conversației</string>
     <string name="servers_info_missing">Nicio informație, încercați să reîncărcați</string>
     <string name="debug_logs">Activează jurnalele</string>
-    <string name="auth_device_authentication_is_disabled_turning_off">Autentificarea dispozitivului este dezactivată. Se dezactivează SimpleX Lock.</string>
+    <string name="auth_device_authentication_is_disabled_turning_off">Autentificarea dispozitivului este dezactivată. Se dezactivează Porcupine Lock.</string>
     <string name="alert_title_group_invitation_expired">Invitația a expirat!</string>
     <string name="info_row_group">Grup</string>
     <string name="invite_to_group_button">Invitați în grup</string>
@@ -953,8 +953,8 @@
     <string name="how_it_helps_privacy">Cum ajută la confidențialitate</string>
     <string name="integrity_msg_duplicate">mesaj duplicat</string>
     <string name="invite_friends">Invitați prietenii</string>
-    <string name="email_invite_subject">Să vorbim în SimpleX Chat</string>
-    <string name="email_invite_body">Salut!\nConectează-te cu mine prin SimpleX Chat: %s</string>
+    <string name="email_invite_subject">Să vorbim în Porcupine</string>
+    <string name="email_invite_body">Salut!\nConectează-te cu mine prin Porcupine: %s</string>
     <string name="for_social_media">Pentru social media</string>
     <string name="hide_profile">Ascunde profilul</string>
     <string name="display_name_cannot_contain_whitespace">Numele afișat nu poate conține spații albe.</string>
@@ -1023,7 +1023,7 @@
     <string name="notification_display_mode_hidden_desc">Ascunde contactul și mesajul</string>
     <string name="notification_new_contact_request">Cerere de contact nouă</string>
     <string name="auth_open_chat_console">Deschide consola conversației</string>
-    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">Autentificarea dispozitivului nu este activată. Puteți activa SimpleX Lock din Setări, după ce activați autentificarea dispozitivului.</string>
+    <string name="auth_device_authentication_is_not_enabled_you_can_turn_on_in_settings_once_enabled">Autentificarea dispozitivului nu este activată. Puteți activa Porcupine Lock din Setări, după ce activați autentificarea dispozitivului.</string>
     <string name="auth_open_migration_to_another_device">Deschideți freastra de migrare</string>
     <string name="message_deleted_or_not_received_error_title">Niciun mesaj</string>
     <string name="report_archive_for_me">Pentru mine</string>
@@ -1302,7 +1302,7 @@
     <string name="invite_friends_short">Invită</string>
     <string name="error_initializing_web_view_wrong_arch">Eroare la inițializarea WebView. Asigurați-vă că aveți WebView instalat și că arhitectura sa suportată este arm64.\nEroare: %s</string>
     <string name="make_private_connection">Stabilește o conexiune privată</string>
-    <string name="open_simplex_chat_to_accept_call">Deschide SimpleX Chat pentru a accepta apelul</string>
+    <string name="open_simplex_chat_to_accept_call">Deschide Porcupine pentru a accepta apelul</string>
     <string name="enable_lock">Activați blocarea</string>
     <string name="alert_text_fragment_encryption_out_of_sync_old_database">Acest lucru se poate întâmpla atunci când tu sau contactul tău ați folosit un backup vechi al bazei de date.</string>
     <string name="la_mode_passcode">Cod de acces</string>
@@ -1359,7 +1359,7 @@
     <string name="link_a_mobile">Conectează un dispozitiv mobil</string>
     <string name="create_list">Creează listă</string>
     <string name="delete_chat_list_menu_action">Șterge</string>
-    <string name="install_simplex_chat_for_terminal">Instalați SimpleX Chat pentru terminal</string>
+    <string name="install_simplex_chat_for_terminal">Instalați Porcupine pentru terminal</string>
     <string name="error_saving_ICE_servers">Eroare la salvarea serverelor ICE</string>
     <string name="theme_colors_section_title">Culorile interfeței</string>
     <string name="total_files_count_and_size">%d fișier(e) cu dimensiunea totală de %s</string>
@@ -1384,7 +1384,7 @@
     <string name="expired_label">expirat</string>
     <string name="app_check_for_updates_button_download">Descărcați %s (%s)</string>
     <string name="app_check_for_updates_button_install">Instalează actualizarea</string>
-    <string name="onboarding_network_operators_app_will_use_for_routing">De exemplu, dacă un contact al tău primește mesaje printr-un server SimpleX Chat, aplicația ta le va trimite printr-un server Flux.</string>
+    <string name="onboarding_network_operators_app_will_use_for_routing">De exemplu, dacă un contact al tău primește mesaje printr-un server Porcupine, aplicația ta le va trimite printr-un server Flux.</string>
     <string name="call_desktop_permission_denied_safari">Deschide Setările Safari / Site-uri web / Microfon, apoi selectează Permite pentru localhost.</string>
     <string name="icon_descr_call_missed">Apel ratat</string>
     <string name="alert_text_encryption_renegotiation_failed">Renegocierea criptării a eșuat.</string>
@@ -1533,7 +1533,7 @@
     <string name="group_display_name_field">Introduceți numele grupului:</string>
     <string name="wallpaper_scale_fill">Umple</string>
     <string name="v6_0_upgrade_app_descr">Descărcați noi versiuni de pe GitHub.</string>
-    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Dacă ai primit un link de invitație SimpleX Chat, îl poți deschide în browser-ul tău:</string>
+    <string name="if_you_received_simplex_invitation_link_you_can_open_in_browser">Dacă ai primit un link de invitație Porcupine, îl poți deschide în browser-ul tău:</string>
     <string name="invalid_contact_link">Link nevalid!</string>
     <string name="network_use_onion_hosts_no">Nu</string>
     <string name="icon_descr_add_members">Invitați membrii</string>
@@ -1798,10 +1798,10 @@
     <string name="system_restricted_background_in_call_desc">Aplicația se poate închide după 1 minut în fundal.</string>
     <string name="unmute_chat">Cu sunet</string>
     <string name="messages_section_description">Această setare se aplică mesajelor din profilul de conversație actual</string>
-    <string name="use_simplex_chat_servers__question">Folosiți servere SimpleX Chat?</string>
+    <string name="use_simplex_chat_servers__question">Folosiți servere Porcupine?</string>
     <string name="network_socks_proxy">Proxy SOCKS</string>
     <string name="network_proxy_username">Nume de utilizator</string>
-    <string name="onboarding_network_operators_simplex_flux_agreement">SimpleX Chat și Flux au ajuns la un acord pentru a include în aplicație servere operate de Flux.</string>
+    <string name="onboarding_network_operators_simplex_flux_agreement">Porcupine și Flux au ajuns la un acord pentru a include în aplicație servere operate de Flux.</string>
     <string name="periodic_notifications_desc">Aplicația preia mesajele noi periodic și consumă câteva procente din baterie pe zi. Aplicația nu folosește notificări push, așadar datele de pe dispozitivul tău nu sunt trimise către servere.</string>
     <string name="la_notice_title_simplex_lock">Blocare SimpleX</string>
     <string name="file_error_auth">Cheie greșită sau adresă necunoscută a fragmentului de fișier - cel mai probabil fișierul este șters.</string>
@@ -1866,7 +1866,7 @@
     <string name="video_will_be_received_when_contact_completes_uploading">Videoclipul va fi primit după ce persoana de contact termină de încărcat.</string>
     <string name="video_will_be_received_when_contact_is_online">Videoclipul va fi primit atunci când persoana ta de contact este online. Te rugăm să aștepți sau să verifici mai târziu!</string>
     <string name="info_view_video_button">video</string>
-    <string name="using_simplex_chat_servers">Utilizarea serverelor SimpleX Chat.</string>
+    <string name="using_simplex_chat_servers">Utilizarea serverelor Porcupine.</string>
     <string name="network_enable_socks">Folosiți proxy SOCKS?</string>
     <string name="unable_to_open_browser_desc">Browserul web implicit este necesar pentru apeluri. Vă rugăm să configurați browserul implicit în sistem și să partajați mai multe informații cu dezvoltatorii.</string>
     <string name="private_routing_show_message_status">Afișează statusul mesajului</string>
@@ -1926,7 +1926,7 @@
     <string name="app_will_ask_to_confirm_unknown_file_servers">Aplicația va cere să confirmați descărcările de pe servere de fișiere necunoscute (cu excepția celor .onion sau când proxy-ul SOCKS este activat).</string>
     <string name="la_mode_system">Sistem</string>
     <string name="receipts_section_description_1">Acestea pot fi ignorate în setările de contact și de grup.</string>
-    <string name="settings_section_title_support">Suport SimpleX Chat</string>
+    <string name="settings_section_title_support">Suport Porcupine</string>
     <string name="settings_section_title_themes">Teme</string>
     <string name="non_fatal_errors_occured_during_import">În timpul importului au apărut câteva erori non-fatale:</string>
     <string name="group_invitation_tap_to_join">Atingeți pentru a vă alătura</string>
@@ -2005,7 +2005,7 @@
     <string name="user_unhide">Afișează</string>
     <string name="servers_info_target">Se afișează informații pentru</string>
     <string name="moderate_message_will_be_deleted_warning">Mesajul va fi șters pentru toți membrii.</string>
-    <string name="thank_you_for_installing_simplex">Vă mulțumim pentru instalarea SimpleX Chat!</string>
+    <string name="thank_you_for_installing_simplex">Vă mulțumim pentru instalarea Porcupine!</string>
     <string name="new_chat_share_profile">Partajează profil</string>
     <string name="unknown_error">Eroare necunoscută</string>
     <string name="servers_info_transport_sessions_section_header">Sesiuni de transport</string>
@@ -2249,7 +2249,7 @@
     <string name="acknowledged">Confirmat</string>
     <string name="acknowledgement_errors">Erori de confirmare</string>
     <string name="auth_you_will_be_required_to_authenticate_when_you_start_or_resume">Vi se va solicita să vă autentificați când porniți sau reluați aplicația după 30 de secunde în fundal.</string>
-    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Poți <font color="#0088ff">să te conectezi la dezvoltatorii SimpleX Chat pentru a le adresa orice întrebări și pentru a primi actualizări</font>.]]></string>
+    <string name="you_can_connect_to_simplex_chat_founder"><![CDATA[Poți <font color="#0088ff">să te conectezi la dezvoltatorii Porcupine pentru a le adresa orice întrebări și pentru a primi actualizări</font>.]]></string>
     <string name="button_add_friends">Adaugă prieteni</string>
     <string name="button_add_team_members">Adaugă membri echipei</string>
     <string name="connect_plan_chat_already_exists">Conversația există deja!</string>
@@ -2312,7 +2312,7 @@
     <string name="accept_pending_member_alert_confirmation_as_member">Acceptă ca membru</string>
     <string name="member_criteria_all">toți</string>
     <string name="chat_list_businesses">Afaceri</string>
-    <string name="onboarding_conditions_by_using_you_agree">Prin utilizarea SimpleX Chat ești de acord să:\n- trimiți doar conținut legal în grupurile publice.\n- respecți ceilalți utilizatori – fără spam.</string>
+    <string name="onboarding_conditions_by_using_you_agree">Prin utilizarea Porcupine ești de acord să:\n- trimiți doar conținut legal în grupurile publice.\n- respecți ceilalți utilizatori – fără spam.</string>
     <string name="one_time_link_can_be_used_with_one_contact_only"><![CDATA[Un link de unică folosință poate fi folosit <i>doar cu un singur contact</i> - partajează-l personal sau prin orice aplicație de mesagerie.]]></string>
     <string name="migrate_from_device_you_must_not_start_database_on_two_device">Nu trebuie să utilizați aceeași bază de date pe două dispozitive.</string>
     <string name="open_on_mobile_and_scan_qr_code"><![CDATA[Deschide <i>Utilizare de pe desktop</i> în aplicația mobilă și scanează codul QR.]]></string>
@@ -2449,7 +2449,7 @@
     <string name="relay_bar_relays_removed">%1$d relee sterse</string>
     <string name="channel_subscriber_count_singular">%1$d abonat</string>
     <string name="channel_subscriber_count_plural">%1$d abonați</string>
-    <string name="badge_supported_simplex">%1$s a susținut SimpleX Chat. Insigna a expirat pe %2$s.</string>
+    <string name="badge_supported_simplex">%1$s a susținut Porcupine. Insigna a expirat pe %2$s.</string>
     <string name="relay_status_accepted">acceptată</string>
     <string name="app_update_required">Aplicația necesita actualizare</string>
     <string name="badge_unknown_key_title">Insigna nu poate fi verificată</string>
@@ -2492,8 +2492,8 @@
     <string name="operator_use_for_names">Pentru rezolvarea numelor</string>
     <string name="error_prefix">Eroare</string>
     <string name="channel_will_start_with_relays">Canalul va porni cu %1$d din %2$d relee. Continui?</string>
-    <string name="badge_supports_simplex">%s susține SimpleX Chat.</string>
-    <string name="badge_invested">%s a investit în campania de crowdfunding SimpleX Chat.</string>
+    <string name="badge_supports_simplex">%s susține Porcupine.</string>
+    <string name="badge_invested">%s a investit în campania de crowdfunding Porcupine.</string>
     <string name="badge_unverified_title">Insignă neverificată</string>
     <string name="badge_unverified_desc">Această insignă nu a putut fi verificată și s-ar putea să nu fie autentică.</string>
     <string name="badge_unknown_key_desc">Insigna este semnată cu o cheie pe care această versiune a aplicației nu o recunoaște. Actualizează aplicația pentru a verifica această insignă.</string>
@@ -2670,7 +2670,7 @@
     <string name="badges_investor_offer_supporter">Investește $100+ și primește o insignă gratuită.</string>
     <string name="badges_investor_offer_legend">Investește $1000+ și primește o insignă de legendă gratuită.</string>
     <string name="badges_investor_offer_learn_more">Află mai multe pe Wefunder</string>
-    <string name="v7_1_invest">Deține o parte din SimpleX Chat! 🚀</string>
+    <string name="v7_1_invest">Deține o parte din Porcupine! 🚀</string>
     <string name="v7_1_supporter_badge_title">Insigne de susținător</string>
     <string name="v7_1_supporter_badge_descr">Fișiere mai mari, disponibile mai mult timp.</string>
     <string name="v7_1_supporter_badge_get">Susține SimpleX și primește o insignă.</string>
